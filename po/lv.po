@@ -8,1123 +8,1128 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-03-24 09:56+0100\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-25 18:59+0000\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <https://l10n.opensuse.org/projects/barrel/barrel-"
+"master/lv/>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 #, c-format
 msgid "%d bits"
-msgstr ""
+msgstr "%d biti"
 
 #, c-format
 msgid "Activate BitLocker %1$s on %2$s (%3$s) with UUID %4$s..."
-msgstr ""
+msgstr "Aktivizēt BitLocker %1$s ierīcē %2$s (%3$s) ar UUID %4$s..."
 
 #, c-format
 msgid "Activate BitLocker on %1$s (%2$s) with UUID %3$s..."
-msgstr ""
+msgstr "Aktivizēt BitLocker ierīcē %1$s (%2$s) ar UUID %3$s..."
 
 #, c-format
 msgid "Activate LUKS %1$s on %2$s (%3$s) with UUID %4$s..."
-msgstr ""
+msgstr "Aktivizēt LUKS %1$s ierīcē %2$s (%3$s) ar UUID %4$s..."
 
 #, c-format
 msgid "Activate LUKS on %1$s (%2$s) with UUID %3$s..."
-msgstr ""
+msgstr "Aktivizēt LUKS ierīcē %1$s (%2$s) ar UUID %3$s..."
 
 msgid "Activating..."
-msgstr ""
+msgstr "Aktivizē..."
 
 msgid "Adds devices to a pool."
-msgstr ""
+msgstr "Pievieno pūlam ierīces."
 
 msgid "Alias for 'create encryption --type luks1'"
-msgstr ""
+msgstr "„create encryption --type luks1” aizstājvārds"
 
 msgid "Alias for 'create encryption --type luks2'"
-msgstr ""
+msgstr "„create encryption --type luks2” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type bcachefs'"
-msgstr ""
+msgstr "„create filesystem --type bcachefs” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type btrfs'"
-msgstr ""
+msgstr "„create filesystem --type btrfs” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type exfat'"
-msgstr ""
+msgstr "„create filesystem --type exfat” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type ext2'"
-msgstr ""
+msgstr "„create filesystem --type ext2” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type ext3'"
-msgstr ""
+msgstr "„create filesystem --type ext3” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type ext4'"
-msgstr ""
+msgstr "„create filesystem --type ext4” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type f2fs'"
-msgstr ""
+msgstr "„create filesystem --type f2fs” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type jfs'"
-msgstr ""
+msgstr "„create filesystem --type jfs” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type nilfs2'"
-msgstr ""
+msgstr "„create filesystem --type nilfs2” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type ntfs'"
-msgstr ""
+msgstr "„create filesystem --type ntfs” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type reiserfs'"
-msgstr ""
+msgstr "„create filesystem --type reiserfs” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type swap'"
-msgstr ""
+msgstr "„create filesystem --type swap” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type udf'"
-msgstr ""
+msgstr "„create filesystem --type udf” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type vfat'"
-msgstr ""
+msgstr "„create filesystem --type vfat” aizstājvārds"
 
 msgid "Alias for 'create filesystem --type xfs'"
-msgstr ""
+msgstr "„create filesystem --type xfs” aizstājvārds"
 
 msgid "Alias for 'create partition-table --type gpt'"
-msgstr ""
+msgstr "„create partition-table --type gpt” aizstājvārds"
 
 msgid "Alias for 'create partition-table --type ms-dos'"
-msgstr ""
+msgstr "„create partition-table --type ms-dos” aizstājvārds"
 
 msgid "Alias for 'create raid --level 0'"
-msgstr ""
+msgstr "„create raid --level 0” aizstājvārds"
 
 msgid "Alias for 'create raid --level 1'"
-msgstr ""
+msgstr "„create raid --level 1” aizstājvārds"
 
 msgid "Alias for 'create raid --level 10'"
-msgstr ""
+msgstr "„create raid --level 10” aizstājvārds"
 
 msgid "Alias for 'create raid --level 4'"
-msgstr ""
+msgstr "„create raid --level 4” aizstājvārds"
 
 msgid "Alias for 'create raid --level 5'"
-msgstr ""
+msgstr "„create raid --level 5” aizstājvārds"
 
 msgid "Alias for 'create raid --level 6'"
-msgstr ""
+msgstr "„create raid --level 6” aizstājvārds"
 
 msgid "Block Size"
-msgstr ""
+msgstr "Bloka izmērs"
 
 msgid "Bus ID"
-msgstr ""
+msgstr "Kopnes ID"
 
 msgid "Chunk Size"
-msgstr ""
+msgstr "Gabala izmērs"
 
 msgid "Cipher"
-msgstr ""
+msgstr "Šifrs"
 
 msgid "Clears the stack."
-msgstr ""
+msgstr "Notīra steku."
 
 msgid "Commands:"
-msgstr ""
+msgstr "Komandas:"
 
 msgid "Commit changes?"
-msgstr ""
+msgstr "Vai veikt izmaiņas?"
 
 msgid "Commits changes to disk and quits barrel."
-msgstr ""
+msgstr "Veic izmaiņas diskā un iziet no barrel."
 
 msgid "Continue?"
-msgstr ""
+msgstr "Vai turpināt?"
 
 msgid "Creates a new LVM logical volume."
-msgstr ""
+msgstr "Izveido jaunu LVM loģisko sējumu."
 
 msgid "Creates a new LVM volume group."
-msgstr ""
+msgstr "Izveido jaunu LVM sējumu grupu."
 
 msgid "Creates a new RAID."
-msgstr ""
+msgstr "Izveido jaunu RAID."
 
 msgid "Creates a new encryption device."
-msgstr ""
+msgstr "Izveido jaunu šifrēšanas ierīci."
 
 msgid "Creates a new file system."
-msgstr ""
+msgstr "Izveido jaunu datņu sistēmu."
 
 msgid "Creates a new partition table."
-msgstr ""
+msgstr "Izveido jaunu nodalījumu tabulu."
 
 msgid "Creates a new pool containing devices."
-msgstr ""
+msgstr "Izveido jaunu pūlu ar ierīcēm."
 
 msgid "Description"
-msgstr ""
+msgstr "Apraksts"
 
 #, c-format
 msgid "Device '%s' cannot be resized."
-msgstr ""
+msgstr "Ierīces „%s” izmēru nevar mainīt."
 
 msgid "Devices"
-msgstr ""
+msgstr "Ierīces"
 
 msgid "Duplicates the top object of the stack."
-msgstr ""
+msgstr "Dublē steka augšējo objektu."
 
 msgid "Enter password:"
-msgstr ""
+msgstr "Ievadiet paroli:"
 
 msgid "Exchanges the top two elements of the stack."
-msgstr ""
+msgstr "Samaina vietām divus steka augšējos elementus."
 
 msgid "Extent Size"
-msgstr ""
+msgstr "Ekstenta izmērs"
 
 msgid "Format"
-msgstr ""
+msgstr "Formāts"
 
 #, c-format
 msgid "GPT on %s"
-msgstr ""
+msgstr "GPT ierīcē %s"
 
 msgid "Generating pools"
-msgstr ""
+msgstr "Ģenerē pūlus"
 
 msgid "Global options:"
-msgstr ""
+msgstr "Globālās opcijas:"
 
 #, c-format
 msgid "Invalid answer '%s'"
-msgstr ""
+msgstr "Nederīga atbilde „%s”"
 
 #, c-format
 msgid "Invalid table style '%s'."
-msgstr ""
+msgstr "Nederīgs tabulas stils „%s”."
 
 #. TRANSLATORS: just a funny remark without further meaning nor context
 msgid "Keep smiling, 'cause that's the most important thing."
-msgstr ""
+msgstr "Turpiniet smaidīt, jo tas ir pats svarīgākais."
 
 msgid "Key File"
-msgstr ""
+msgstr "Atslēgas datne"
 
 msgid "Key Size"
-msgstr ""
+msgstr "Atslēgas izmērs"
 
 #, c-format
 msgid "LUKS on %s"
-msgstr ""
+msgstr "LUKS ierīcē %s"
 
 #, c-format
 msgid "LVM logical volume %s"
-msgstr ""
+msgstr "LVM loģiskais sējums %s"
 
 #, c-format
 msgid "LVM volume group %s"
-msgstr ""
+msgstr "LVM sējumu grupa %s"
 
 msgid "Label"
-msgstr ""
+msgstr "Etiķete"
 
 msgid "Level"
-msgstr ""
+msgstr "Līmenis"
 
 msgid "Loading pools..."
-msgstr ""
+msgstr "Ielādē pūlus..."
 
 msgid "Loads pools."
-msgstr ""
+msgstr "Ielādē pūlus."
 
 msgid "Loads the staging devicegraph from a file."
-msgstr ""
+msgstr "Ielādē plānoto ierīču grafu no datnes."
 
 #, c-format
 msgid "MS-DOS on %s"
-msgstr ""
+msgstr "MS-DOS ierīcē %s"
 
 msgid "Metadata"
-msgstr ""
+msgstr "Metadati"
 
 #, c-format
 msgid "Missing argument for command option '%s'."
-msgstr ""
+msgstr "Komandas opcijai „%s” trūkst argumenta."
 
 #, c-format
 msgid "Missing argument for global option '%s'."
-msgstr ""
+msgstr "Globālajai opcijai „%s” trūkst argumenta."
 
 msgid "Missing block devices."
-msgstr ""
+msgstr "Trūkst bloka ierīču."
 
 msgid "Missing size option."
-msgstr ""
+msgstr "Trūkst izmēra opcijas."
 
 msgid "Model"
-msgstr ""
+msgstr "Modelis"
 
 msgid "Mount Point"
-msgstr ""
+msgstr "Montēšanas punkts"
 
 msgid "Name"
-msgstr ""
+msgstr "Nosaukums"
 
 msgid "New size too big."
-msgstr ""
+msgstr "Jaunais izmērs ir pārāk liels."
 
 msgid "New size too small."
-msgstr ""
+msgstr "Jaunais izmērs ir pārāk mazs."
 
 #, c-format
 msgid "No block devices allowed for command option '%s'."
-msgstr ""
+msgstr "Komandas opcijai „%s” bloka ierīces nav atļautas."
 
 msgid "No global block devices allowed."
-msgstr ""
+msgstr "Globālas bloka ierīces nav atļautas."
 
 msgid "PBKDF"
-msgstr ""
+msgstr "PBKDF"
 
 msgid "Passwords do not match."
-msgstr ""
+msgstr "Paroles nesakrīt."
 
 msgid "Pool"
-msgstr ""
+msgstr "Pūls"
 
 msgid "Position"
-msgstr ""
+msgstr "Pozīcija"
 
 msgid "Prints help."
-msgstr ""
+msgstr "Parāda palīdzību."
 
 msgid "Prints the stack."
-msgstr ""
+msgstr "Parāda steku."
 
 msgid "Probing..."
-msgstr ""
+msgstr "Nosaka ierīces..."
 
 msgid "Profiles"
-msgstr ""
+msgstr "Profili"
 
 msgid "Quit?"
-msgstr ""
+msgstr "Vai iziet?"
 
 msgid "Quits barrel."
-msgstr ""
+msgstr "Iziet no barrel."
 
 #, c-format
 msgid "RAID %s"
-msgstr ""
+msgstr "RAID %s"
 
 msgid "RAID level already set for command 'raid'"
-msgstr ""
+msgstr "RAID līmenis komandai „raid” jau ir iestatīts"
 
 msgid "Raid level missing for command 'raid'"
-msgstr ""
+msgstr "Komandai „raid” trūkst RAID līmeņa"
 
 msgid "Removes a device."
-msgstr ""
+msgstr "Noņem ierīci."
 
 msgid "Removes a pool."
-msgstr ""
+msgstr "Noņem pūlu."
 
 msgid "Removes devices from a pool."
-msgstr ""
+msgstr "Noņem ierīces no pūla."
 
 msgid "Removes the top object from the stack."
-msgstr ""
+msgstr "Noņem steka augšējo objektu."
 
 msgid "Renames pool."
-msgstr ""
+msgstr "Pārdēvē pūlu."
 
 msgid "Resizes a device."
-msgstr ""
+msgstr "Maina ierīces izmēru."
 
 msgid "Restores the staging devicegraph to the last backup."
-msgstr ""
+msgstr "Atjauno plānoto ierīču grafu no pēdējā dublējuma."
 
 msgid "Save pools"
-msgstr ""
+msgstr "Saglabāt pūlus"
 
 msgid "Saves pools."
-msgstr ""
+msgstr "Saglabā pūlus."
 
 msgid "Saves the devicegraph to a file."
-msgstr ""
+msgstr "Saglabā ierīču grafu datnē."
 
 msgid "Saving pools..."
-msgstr ""
+msgstr "Saglabā pūlus..."
 
 #, c-format
 msgid "Setting id of partition %s from unsupported value to %s."
-msgstr ""
+msgstr "Nodalījuma %s neatbalstīto ID vērtību nomaina uz %s."
 
 msgid "Shows DASDs."
-msgstr ""
+msgstr "Rāda DASD."
 
 msgid "Shows LVM volume groups."
-msgstr ""
+msgstr "Rāda LVM sējumu grupas."
 
 msgid "Shows RAIDs."
-msgstr ""
+msgstr "Rāda RAID."
 
 msgid "Shows actiongraph."
-msgstr ""
+msgstr "Rāda darbību grafu."
 
 msgid "Shows commit actions."
-msgstr ""
+msgstr "Rāda veicamās darbības."
 
 msgid "Shows device tree."
-msgstr ""
+msgstr "Rāda ierīču koku."
 
 msgid "Shows devicegraph."
-msgstr ""
+msgstr "Rāda ierīču grafu."
 
 msgid "Shows disks."
-msgstr ""
+msgstr "Rāda diskus."
 
 msgid "Shows encryption devices."
-msgstr ""
+msgstr "Rāda šifrēšanas ierīces."
 
 msgid "Shows filesystems."
-msgstr ""
+msgstr "Rāda datņu sistēmas."
 
 msgid "Shows multipath devices."
-msgstr ""
+msgstr "Rāda vairākceļu ierīces."
 
 msgid "Shows pools."
-msgstr ""
+msgstr "Rāda pūlus."
 
 msgid "Size"
-msgstr ""
+msgstr "Izmērs"
 
 msgid "Stripes"
-msgstr ""
+msgstr "Svītras"
 
 msgid "The command has the following subcommands:"
-msgstr ""
+msgstr "Komandai ir šādas apakškomandas:"
 
 #. TRANSLATORS: transport layer/bus of a disk, e.g. SATA or USB
 msgid "Transport"
-msgstr ""
+msgstr "Transports"
 
 msgid "Type"
-msgstr ""
+msgstr "Tips"
 
 #, c-format
 msgid "Unknown global option '%s'."
-msgstr ""
+msgstr "Nezināma globālā opcija „%s”."
 
 #, c-format
 msgid "Unknown option '%s' for command '%s'."
-msgstr ""
+msgstr "Nezināma opcija „%s” komandai „%s”."
 
 msgid "Usage"
-msgstr ""
+msgstr "Lietojums"
 
 #, c-format
 msgid "Use an integer number from %d to %d."
-msgstr ""
+msgstr "Lietojiet veselu skaitli no %d līdz %d."
 
 msgid "Used"
-msgstr ""
+msgstr "Izmantots"
 
 msgid "Vendor"
-msgstr ""
+msgstr "Ražotājs"
 
 msgid "Verify password:"
-msgstr ""
+msgstr "Apstipriniet paroli:"
 
 msgid "[ pushes a mark on the stack."
-msgstr ""
+msgstr "[ ievieto stekā atzīmi."
 
 msgid "] constructs an array."
-msgstr ""
+msgstr "] izveido masīvu."
 
 msgid "activate by"
-msgstr ""
+msgstr "aktivizēt pēc"
 
 msgid "activate options"
-msgstr ""
+msgstr "aktivizēšanas opcijas"
 
 msgid "activate storage systems at startup"
-msgstr ""
+msgstr "startējot aktivizēt krātuves sistēmas"
 
 msgid "activate-by label requires a label"
-msgstr ""
+msgstr "aktivizēšanai pēc etiķetes ir nepieciešama etiķete"
 
 msgid "answer all questions with yes"
-msgstr ""
+msgstr "uz visiem jautājumiem atbildēt ar jā"
 
 #, c-format
 msgid "array with %d object"
 msgid_plural "array with %d objects"
-msgstr[0] ""
-msgstr[1] ""
+msgstr[0] "masīvs ar %d objektiem"
+msgstr[1] "masīvs ar %d objektu"
+msgstr[2] "masīvs ar %d objektiem"
 
 #. TRANSLATORS: error message, the argument for the command line option
 #. 'devices' is bad
 msgid "bad devices argument"
-msgstr ""
+msgstr "nepareizs opcijas devices arguments"
 
 msgid "bad stripes argument"
-msgstr ""
+msgstr "nepareizs opcijas stripes arguments"
 
 msgid "be more verbose"
-msgstr ""
+msgstr "detalizētāka izvade"
 
 msgid "be quiet"
-msgstr ""
+msgstr "klusais režīms"
 
 #, c-format
 msgid "block device '%s' cannot be removed"
-msgstr ""
+msgstr "bloka ierīci „%s” nevar noņemt"
 
 #, c-format
 msgid "block device '%s' cannot be used as a regular block device"
-msgstr ""
+msgstr "bloka ierīci „%s” nevar lietot kā parastu bloka ierīci"
 
 #, c-format
 msgid "block device '%s' is in use"
-msgstr ""
+msgstr "bloka ierīce „%s” tiek lietota"
 
 msgid "block devices for LVM volume group missing"
-msgstr ""
+msgstr "LVM sējumu grupai trūkst bloka ierīču"
 
 msgid "block devices for RAID missing"
-msgstr ""
+msgstr "RAID trūkst bloka ierīču"
 
 msgid "block devices for filesystem missing"
-msgstr ""
+msgstr "datņu sistēmai trūkst bloka ierīču"
 
 msgid "block devices missing for command 'raid'"
-msgstr ""
+msgstr "komandai „raid” trūkst bloka ierīču"
 
 #. TRANSLATORS: error message, 'close' refers to close system call
 #, c-format
 msgid "close for json file '%s' failed"
-msgstr ""
+msgstr "close JSON datnei „%s” neizdevās"
 
 #, c-format
 msgid "closing json file '%s' failed"
-msgstr ""
+msgstr "JSON datnes „%s” aizvēršana neizdevās"
 
 msgid "deleted device"
-msgstr ""
+msgstr "ierīce dzēsta"
 
 #, c-format
 msgid "device '%s' not found in mapping"
-msgstr ""
+msgstr "ierīce „%s” kartējumā nav atrasta"
 
 msgid "do not add in /etc/crypttab"
-msgstr ""
+msgstr "nepievienot datnē /etc/crypttab"
 
 msgid "do not add in /etc/fstab"
-msgstr ""
+msgstr "nepievienot datnē /etc/fstab"
 
 msgid "do not add in /etc/mdadm.conf"
-msgstr ""
+msgstr "nepievienot datnē /etc/mdadm.conf"
 
 msgid "do not commit anything to disk"
-msgstr ""
+msgstr "neveikt nekādas izmaiņas diskā"
 
 msgid "do not show colors"
-msgstr ""
+msgstr "nerādīt krāsas"
 
 msgid "do not show partitions on DASDs"
-msgstr ""
+msgstr "nerādīt DASD nodalījumus"
 
 msgid "do not show partitions on RAIDs"
-msgstr ""
+msgstr "nerādīt RAID nodalījumus"
 
 #. TRANSLATORS: help text
 msgid "do not show partitions on disks"
-msgstr ""
+msgstr "nerādīt disku nodalījumus"
 
 msgid "do not show partitions on multipath devices"
-msgstr ""
+msgstr "nerādīt vairākceļu ierīču nodalījumus"
 
 msgid "done"
-msgstr ""
+msgstr "gatavs"
 
 #, c-format
 msgid "element of array for '%s' not string"
-msgstr ""
+msgstr "„%s” masīva elements nav virkne"
 
 #, c-format
 msgid "element of devices array for '%s' not string"
-msgstr ""
+msgstr "„%s” ierīču masīva elements nav virkne"
 
 msgid "encryption type"
-msgstr ""
+msgstr "šifrēšanas tips"
 
 msgid "encryption type already set for command 'encryption'"
-msgstr ""
+msgstr "šifrēšanas tips komandai „encryption” jau ir iestatīts"
 
 msgid "encryption type missing for command 'encryption'"
-msgstr ""
+msgstr "komandai „encryption” trūkst šifrēšanas tipa"
 
 msgid "error:"
-msgstr ""
+msgstr "kļūda:"
 
 #, c-format
 msgid "excessive content in json file '%s'"
-msgstr ""
+msgstr "JSON datnē „%s” ir lieks saturs"
 
 msgid "failed to calculate actions"
-msgstr ""
+msgstr "neizdevās aprēķināt darbības"
 
 #, c-format
 msgid "failed to parse size '%s'"
-msgstr ""
+msgstr "neizdevās parsēt izmēru „%s”"
 
 #, c-format
 msgid "filesystem %s on %s"
-msgstr ""
+msgstr "datņu sistēma %s ierīcē %s"
 
 msgid "filesystem type already set for command 'filesystem'"
-msgstr ""
+msgstr "datņu sistēmas tips komandai „filesystem” jau ir iestatīts"
 
 msgid "filesystem type missing for command 'filesystem'"
-msgstr ""
+msgstr "komandai „filesystem” trūkst datņu sistēmas tipa"
 
 msgid "force if block device is in use"
-msgstr ""
+msgstr "veikt piespiedu kārtā, ja bloka ierīce tiek lietota"
 
 msgid "force if block devices are in use"
-msgstr ""
+msgstr "veikt piespiedu kārtā, ja bloka ierīces tiek lietotas"
 
 msgid "go downwards"
-msgstr ""
+msgstr "iet lejup"
 
 msgid "go upwards"
-msgstr ""
+msgstr "iet augšup"
 
 #, c-format
 msgid "invalid devices value '%d'"
-msgstr ""
+msgstr "nederīga ierīču vērtība „%d”"
 
 msgid "invalid logical volume name for command 'lv'"
-msgstr ""
+msgstr "nederīgs loģiskā sējuma nosaukums komandai „lv”"
 
 #, c-format
 msgid "invalid path '%s'"
-msgstr ""
+msgstr "nederīgs ceļš „%s”"
 
 #, c-format
 msgid "invalid size '%s'"
-msgstr ""
+msgstr "nederīgs izmērs „%s”"
 
 msgid "invalid volume group name for command 'vg'"
-msgstr ""
+msgstr "nederīgs sējumu grupas nosaukums komandai „vg”"
 
 msgid "keep underlying partitions"
-msgstr ""
+msgstr "paturēt pamatā esošos nodalījumus"
 
 msgid "label only supported for LUKS2"
-msgstr ""
+msgstr "etiķeti atbalsta tikai LUKS2"
 
 #, c-format
 msgid "logical volume '%s' has size zero"
-msgstr ""
+msgstr "loģiskā sējuma „%s” izmērs ir nulle"
 
 #, c-format
 msgid "mapped DASD for '%s' has different format"
-msgstr ""
+msgstr "„%s” kartētajai DASD ierīcei ir cits formāts"
 
 #, c-format
 msgid "mapped DASD for '%s' has different type"
-msgstr ""
+msgstr "„%s” kartētajai DASD ierīcei ir cits tips"
 
 #, c-format
 msgid "mapped DASD for '%s' mapped twice"
-msgstr ""
+msgstr "„%s” kartētā DASD ierīce ir kartēta divreiz"
 
 #, c-format
 msgid "mapped DM RAID for '%s' mapped twice"
-msgstr ""
+msgstr "„%s” kartētais DM RAID ir kartēts divreiz"
 
 #, c-format
 msgid "mapped device for '%s' has different block size"
-msgstr ""
+msgstr "„%s” kartētajai ierīcei ir cits bloka izmērs"
 
 #, c-format
 msgid "mapped device for '%s' is not a DASD"
-msgstr ""
+msgstr "„%s” kartētā ierīce nav DASD"
 
 #, c-format
 msgid "mapped device for '%s' is not a DM RAID"
-msgstr ""
+msgstr "„%s” kartētā ierīce nav DM RAID"
 
 #, c-format
 msgid "mapped device for '%s' is not a disk"
-msgstr ""
+msgstr "„%s” kartētā ierīce nav disks"
 
 #, c-format
 msgid "mapped device for '%s' is not a multipath"
-msgstr ""
+msgstr "„%s” kartētā ierīce nav vairākceļu ierīce"
 
 #, c-format
 msgid "mapped device for '%s' is smaller"
-msgstr ""
+msgstr "„%s” kartētā ierīce ir mazāka"
 
 #, c-format
 msgid "mapped device for '%s' not found"
-msgstr ""
+msgstr "„%s” kartētā ierīce nav atrasta"
 
 #, c-format
 msgid "mapped disk for '%s' mapped twice"
-msgstr ""
+msgstr "„%s” kartētais disks ir kartēts divreiz"
 
 #, c-format
 msgid "mapped multipath for '%s' mapped twice"
-msgstr ""
+msgstr "„%s” kartētā vairākceļu ierīce ir kartēta divreiz"
 
 #, c-format
 msgid "mapping %s to %s"
-msgstr ""
+msgstr "kartē %s uz %s"
 
 #, c-format
 msgid "mapping not found in json file '%s'"
-msgstr ""
+msgstr "JSON datnē „%s” kartējums nav atrasts"
 
 msgid "missing block device"
-msgstr ""
+msgstr "trūkst bloka ierīces"
 
 msgid "missing partitionable"
-msgstr ""
+msgstr "trūkst ierīces, ko var sadalīt nodalījumos"
 
 msgid "mkfs options"
-msgstr ""
+msgstr "mkfs opcijas"
 
 msgid "mount by"
-msgstr ""
+msgstr "montēt pēc"
 
 msgid "mount options"
-msgstr ""
+msgstr "montēšanas opcijas"
 
 msgid "mount options require a path"
-msgstr ""
+msgstr "montēšanas opcijām ir nepieciešams ceļš"
 
 msgid "mount path"
-msgstr ""
+msgstr "montēšanas ceļš"
 
 msgid "mount-by label requires a label"
-msgstr ""
+msgstr "montēšanai pēc etiķetes ir nepieciešama etiķete"
 
 msgid "mount-by requires a path"
-msgstr ""
+msgstr "opcijai mount-by ir nepieciešams ceļš"
 
 msgid "multiple devices"
-msgstr ""
+msgstr "vairākas ierīces"
 
 #. TRANSLATORS: Abbreviation for "no". Translation must be different from
 #. translation for "y" ("yes").
 msgid "n"
-msgstr ""
+msgstr "n"
 
 msgid "name missing for command 'devicegraph'"
-msgstr ""
+msgstr "komandai „devicegraph” trūkst nosaukuma"
 
 msgid "name missing for command 'encryption'"
-msgstr ""
+msgstr "komandai „encryption” trūkst nosaukuma"
 
 msgid "name missing for command 'lv'"
-msgstr ""
+msgstr "komandai „lv” trūkst nosaukuma"
 
 msgid "name missing for command 'vg'"
-msgstr ""
+msgstr "komandai „vg” trūkst nosaukuma"
 
 msgid "name of RAID already exists"
-msgstr ""
+msgstr "RAID nosaukums jau eksistē"
 
 msgid "name of devicegraph"
-msgstr ""
+msgstr "ierīču grafa nosaukums"
 
 msgid "name of devicegraph file"
-msgstr ""
+msgstr "ierīču grafa datnes nosaukums"
 
 msgid "name of encryption already exists"
-msgstr ""
+msgstr "šifrēšanas ierīces nosaukums jau eksistē"
 
 msgid "name of logical volume already exists"
-msgstr ""
+msgstr "loģiskā sējuma nosaukums jau eksistē"
 
 msgid "name of mapping file"
-msgstr ""
+msgstr "kartējuma datnes nosaukums"
 
 msgid "name of new pool"
-msgstr ""
+msgstr "jaunā pūla nosaukums"
 
 msgid "name of pool"
-msgstr ""
+msgstr "pūla nosaukums"
 
 msgid "name of pool to use"
-msgstr ""
+msgstr "lietojamā pūla nosaukums"
 
 msgid "name of volume group"
-msgstr ""
+msgstr "sējumu grupas nosaukums"
 
 msgid "name of volume group already exists"
-msgstr ""
+msgstr "sējumu grupas nosaukums jau eksistē"
 
 msgid "neither + nor - allowed in size"
-msgstr ""
+msgstr "izmērā nav atļauts ne +, ne -"
 
 msgid "new name"
-msgstr ""
+msgstr "jaunais nosaukums"
 
 msgid "new size"
-msgstr ""
+msgstr "jaunais izmērs"
 
 #. TRANSLATORS: error message
 msgid "no backup available for undo"
-msgstr ""
+msgstr "nav pieejams dublējums atsaukšanai"
 
 #, c-format
 msgid "no mapping DASD for '%s' found"
-msgstr ""
+msgstr "„%s” nav atrasts DASD kartējums"
 
 #, c-format
 msgid "no mapping DM RAID for '%s' found"
-msgstr ""
+msgstr "„%s” nav atrasts DM RAID kartējums"
 
 #, c-format
 msgid "no mapping disk for '%s' found"
-msgstr ""
+msgstr "„%s” nav atrasts diska kartējums"
 
 #, c-format
 msgid "no mapping multipath for '%s' found"
-msgstr ""
+msgstr "„%s” nav atrasts vairākceļu ierīces kartējums"
 
 msgid "no mark on stack"
-msgstr ""
+msgstr "stekā nav atzīmes"
 
 msgid "not a block device in array"
-msgstr ""
+msgstr "masīvā ir kas cits, nevis bloka ierīce"
 
 msgid "not a block device on stack"
-msgstr ""
+msgstr "stekā nav bloka ierīces"
 
 msgid "not a block device or array of block devices on stack"
-msgstr ""
+msgstr "stekā nav bloka ierīces vai bloka ierīču masīva"
 
 msgid "not a device in array"
-msgstr ""
+msgstr "masīvā ir kas cits, nevis ierīce"
 
 msgid "not a device on stack"
-msgstr ""
+msgstr "stekā nav ierīces"
 
 msgid "not a partition table in array"
-msgstr ""
+msgstr "masīvā ir kas cits, nevis nodalījumu tabula"
 
 msgid "not a partition table on stack"
-msgstr ""
+msgstr "stekā nav nodalījumu tabulas"
 
 msgid "not a partition table or array of partition tables on stack"
-msgstr ""
+msgstr "stekā nav nodalījumu tabulas vai nodalījumu tabulu masīva"
 
 msgid "not a partitionable"
-msgstr ""
+msgstr "ierīci nevar sadalīt nodalījumos"
 
 msgid "not a partitionable on stack"
-msgstr ""
+msgstr "stekā nav ierīces, ko var sadalīt nodalījumos"
 
 msgid "not a volume group on stack"
-msgstr ""
+msgstr "stekā nav sējumu grupas"
 
 msgid "number of stripes"
-msgstr ""
+msgstr "svītru skaits"
 
 msgid "old name"
-msgstr ""
+msgstr "vecais nosaukums"
 
 msgid "only one block device allowed"
-msgstr ""
+msgstr "atļauta tikai viena bloka ierīce"
 
 msgid "only one partition table allowed"
-msgstr ""
+msgstr "atļauta tikai viena nodalījumu tabula"
 
 msgid "only one partitionable allowed"
-msgstr ""
+msgstr "atļauta tikai viena ierīce, ko var sadalīt nodalījumos"
 
 #. TRANSLATORS: error message, 'open' refers to open system call
 #, c-format
 msgid "open for json file '%s' failed"
-msgstr ""
+msgstr "open JSON datnei „%s” neizdevās"
 
 #, c-format
 msgid "opening json file '%s' failed"
-msgstr ""
+msgstr "JSON datnes „%s” atvēršana neizdevās"
 
 #, c-format
 msgid "option --devices not allowed for %s"
-msgstr ""
+msgstr "%s opcija --devices nav atļauta"
 
 #, c-format
 msgid "parsing json file '%s' failed"
-msgstr ""
+msgstr "JSON datnes „%s” parsēšana neizdevās"
 
 msgid "partition table type"
-msgstr ""
+msgstr "nodalījumu tabulas tips"
 
 msgid "partition table type already set command 'partition-table'"
-msgstr ""
+msgstr "nodalījumu tabulas tips komandai „partition-table” jau ir iestatīts"
 
 msgid "partition table type missing for command 'partition-table'"
-msgstr ""
+msgstr "komandai „partition-table” trūkst nodalījumu tabulas tipa"
 
 #, c-format
 msgid "partitionable '%s' cannot be used as a regular partitionable"
-msgstr ""
+msgstr "„%s” nevar lietot kā parastu ierīci, ko var sadalīt nodalījumos"
 
 #, c-format
 msgid "partitionable '%s' is in use"
-msgstr ""
+msgstr "nodalījumos sadalāmā ierīce „%s” tiek lietota"
 
 #, c-format
 msgid "path '%s' already used"
-msgstr ""
+msgstr "ceļš „%s” jau tiek lietots"
 
 #. TRANSLATORS: do not translate 'swap' nor 'none'
 msgid "path must be 'swap' or 'none'"
-msgstr ""
+msgstr "ceļam jābūt „swap” vai „none”"
 
 msgid ""
 "pool argument and blk devices not allowed together for command 'encryption'"
 msgstr ""
+"komandai „encryption” nav atļauts vienlaikus norādīt pūlu un bloka ierīces"
 
 msgid ""
 "pool argument and blk devices not allowed together for command 'filesystem'"
 msgstr ""
+"komandai „filesystem” nav atļauts vienlaikus norādīt pūlu un bloka ierīces"
 
 msgid "pool argument and blk devices not allowed together for command 'vg'"
-msgstr ""
+msgstr "komandai „vg” nav atļauts vienlaikus norādīt pūlu un bloka ierīces"
 
 msgid "pool is empty"
-msgstr ""
+msgstr "pūls ir tukšs"
 
 msgid "pool name"
-msgstr ""
+msgstr "pūla nosaukums"
 
 msgid "probe used space"
-msgstr ""
+msgstr "noteikt izmantoto vietu"
 
 #. TRANSLATORS: error message, 'read' refers to read system call
 #, c-format
 msgid "read for json file '%s' failed"
-msgstr ""
+msgstr "read JSON datnei „%s” neizdevās"
 
 msgid "run with a rootprefix"
-msgstr ""
+msgstr "palaist ar saknes prefiksu"
 
 msgid "set PBKDF"
-msgstr ""
+msgstr "iestatīt PBKDF"
 
 msgid "set RAID level"
-msgstr ""
+msgstr "iestatīt RAID līmeni"
 
 msgid "set RAID metadata version"
-msgstr ""
+msgstr "iestatīt RAID metadatu versiju"
 
 msgid "set RAID name"
-msgstr ""
+msgstr "iestatīt RAID nosaukumu"
 
 msgid "set a key file"
-msgstr ""
+msgstr "iestatīt atslēgas datni"
 
 msgid "set chunk size"
-msgstr ""
+msgstr "iestatīt gabala izmēru"
 
 msgid "set cipher"
-msgstr ""
+msgstr "iestatīt šifru"
 
 msgid "set extent size"
-msgstr ""
+msgstr "iestatīt ekstenta izmēru"
 
 msgid "set file system label"
-msgstr ""
+msgstr "iestatīt datņu sistēmas etiķeti"
 
 msgid "set file system type"
-msgstr ""
+msgstr "iestatīt datņu sistēmas tipu"
 
 msgid "set key size"
-msgstr ""
+msgstr "iestatīt atslēgas izmēru"
 
 msgid "set label of device"
-msgstr ""
+msgstr "iestatīt ierīces etiķeti"
 
 msgid "set name of device"
-msgstr ""
+msgstr "iestatīt ierīces nosaukumu"
 
 msgid "set name of logical volume"
-msgstr ""
+msgstr "iestatīt loģiskā sējuma nosaukumu"
 
 msgid "set name of volume group"
-msgstr ""
+msgstr "iestatīt sējumu grupas nosaukumu"
 
 msgid "set number of devices"
-msgstr ""
+msgstr "iestatīt ierīču skaitu"
 
 msgid "set profiles"
-msgstr ""
+msgstr "iestatīt profilus"
 
 msgid "set size"
-msgstr ""
+msgstr "iestatīt izmēru"
 
 msgid "set size of RAID"
-msgstr ""
+msgstr "iestatīt RAID izmēru"
 
 msgid "set size of logical volume"
-msgstr ""
+msgstr "iestatīt loģiskā sējuma izmēru"
 
 msgid "set size of volume group"
-msgstr ""
+msgstr "iestatīt sējumu grupas izmēru"
 
 #, c-format
 msgid "several mapping DASDs for '%s' found"
-msgstr ""
+msgstr "„%s” atrasti vairāki DASD kartējumi"
 
 #, c-format
 msgid "several mapping DM RAIDs for '%s' found"
-msgstr ""
+msgstr "„%s” atrasti vairāki DM RAID kartējumi"
 
 #, c-format
 msgid "several mapping disks for '%s' found"
-msgstr ""
+msgstr "„%s” atrasti vairāki disku kartējumi"
 
 #, c-format
 msgid "several mapping multipath for '%s' found"
-msgstr ""
+msgstr "„%s” atrasti vairāki vairākceļu ierīču kartējumi"
 
 msgid "show colors"
-msgstr ""
+msgstr "rādīt krāsas"
 
 msgid "show condensed instead of detailed actions"
-msgstr ""
+msgstr "rādīt saīsinātas, nevis detalizētas darbības"
 
 msgid "show help and exit"
-msgstr ""
+msgstr "parādīt palīdzību un iziet"
 
 msgid "show version and exit"
-msgstr ""
+msgstr "parādīt versijas informāciju un iziet"
 
 msgid "size argument missing for command 'encryption'"
-msgstr ""
+msgstr "komandai „encryption” trūkst izmēra argumenta"
 
 msgid "size argument missing for command 'filesystem'"
-msgstr ""
+msgstr "komandai „filesystem” trūkst izmēra argumenta"
 
 msgid "size argument required for command 'raid'"
-msgstr ""
+msgstr "komandai „raid” ir nepieciešams izmēra arguments"
 
 msgid "size argument required for command 'vg'"
-msgstr ""
+msgstr "komandai „vg” ir nepieciešams izmēra arguments"
 
 msgid "size missing for command 'lv'"
-msgstr ""
+msgstr "komandai „lv” trūkst izmēra"
 
 msgid "size of stripes"
-msgstr ""
+msgstr "svītru izmērs"
 
 msgid "size too small for command 'lv'"
-msgstr ""
+msgstr "izmērs komandai „lv” ir pārāk mazs"
 
 msgid "size too small for file system"
-msgstr ""
+msgstr "izmērs datņu sistēmai ir pārāk mazs"
 
 msgid "spare devices not allowed for raid level"
-msgstr ""
+msgstr "šim RAID līmenim rezerves ierīces nav atļautas"
 
 msgid "stack empty"
-msgstr ""
+msgstr "steks ir tukšs"
 
 msgid "stack empty during dup"
-msgstr ""
+msgstr "dup laikā steks ir tukšs"
 
 msgid "stack empty during pop"
-msgstr ""
+msgstr "pop laikā steks ir tukšs"
 
 msgid "stackunderflow during exch"
-msgstr ""
+msgstr "exch laikā stekā trūkst elementu"
 
 #. TRANSLATORS: error message, 'stat' refers to stat system call
 #, c-format
 msgid "stat for json file '%s' failed"
-msgstr ""
+msgstr "stat JSON datnei „%s” neizdevās"
 
 msgid "table style"
-msgstr ""
+msgstr "tabulas stils"
 
 msgid "too few raid devices for raid level"
-msgstr ""
+msgstr "šim RAID līmenim ir pārāk maz RAID ierīču"
 
 msgid "tune options"
-msgstr ""
+msgstr "pielāgošanas opcijas"
 
 #, c-format
 msgid "tune options not allowed for %s"
-msgstr ""
+msgstr "%s pielāgošanas opcijas nav atļautas"
 
 #, c-format
 msgid "unknown activate-by type '%s'"
-msgstr ""
+msgstr "nezināms aktivizēšanas veids „%s”"
 
 #, c-format
 msgid "unknown btrfs profile '%s'"
-msgstr ""
+msgstr "nezināms btrfs profils „%s”"
 
 msgid "unknown encryption type"
-msgstr ""
+msgstr "nezināms šifrēšanas tips"
 
 #, c-format
 msgid "unknown filesystem type '%s'"
-msgstr ""
+msgstr "nezināms datņu sistēmas tips „%s”"
 
 #, c-format
 msgid "unknown mount-by type '%s'"
-msgstr ""
+msgstr "nezināms montēšanas veids „%s”"
 
 msgid "unknown partition table type"
-msgstr ""
+msgstr "nezināms nodalījumu tabulas tips"
 
 #, c-format
 msgid "unknown probe-used-space mode '%s'"
-msgstr ""
+msgstr "nezināms probe-used-space režīms „%s”"
 
 msgid "unknown raid level for command 'raid'"
-msgstr ""
+msgstr "nezināms RAID līmenis komandai „raid”"
 
 #. TRANSLATORS: help text
 msgid "use probed instead of staging devicegraph"
-msgstr ""
+msgstr "lietot noteikto, nevis plānoto ierīču grafu"
 
 #, c-format
 msgid "value for '%s' neither string nor array"
-msgstr ""
+msgstr "„%s” vērtība nav ne virkne, ne masīvs"
 
 msgid "value of description entry not a string"
-msgstr ""
+msgstr "apraksta ieraksta vērtība nav virkne"
 
 msgid "value of devices entry not an array"
-msgstr ""
+msgstr "ierīču ieraksta vērtība nav masīvs"
 
 #, c-format
 msgid "volume group '%s' is over-committed"
-msgstr ""
+msgstr "sējumu grupā „%s” piešķirts vairāk vietas, nekā pieejams"
 
 msgid "wrong number of partitionables"
-msgstr ""
+msgstr "nepareizs nodalījumos sadalāmo ierīču skaits"
 
 #. TRANSLATORS: Abbreviation for "yes". Translation must be different from
 #. translation for "n" ("no").
 msgid "y"
-msgstr ""
+msgstr "j"
